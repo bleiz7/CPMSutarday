@@ -1,5 +1,5 @@
 ![Изображение](https://github.com/bleiz7/CPMSutarday/blob/main/Снимок%20экрана%202026-12-18%20182509.png)
-![Изображение](file:///C:/Users/arthu/OneDrive/Изображения/Screenshots/Снимок%20экрана%202026-12-18%20182555.png)
+![Изображение](https://github.com/bleiz7/CPMSutarday/blob/main/Снимок%20экрана%202026-12-18%20182555.png)
 
 # Проект Game Community
 - Первые строки это заголовок и приветствие сообщества(название, версия, автор)
